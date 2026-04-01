@@ -24,7 +24,7 @@ Add this block to `.vscode/mcp.json`:
     "candynewsbrief-demo": {
       "type": "stdio",
       "command": "node",
-      "cwd": "${workspaceFolder}/tools/mcp-demo",
+      "cwd": "${workspaceFolder}/mcp-demo",
       "args": ["index.js"]
     }
   }
