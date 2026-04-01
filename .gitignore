@@ -1,0 +1,13 @@
+doc/archived/
+doc/
+backend/go/newsBriefBot.exe
+backend/go/newsBriefBot.exe~
+backend/go/newsBriefBot
+frontend/public/favicon_io.zip
+backend/go/json/index.cn.json
+backend/go/json/index.en.json
+backend/go/json/index.jp.json
+backend/go/json/index.json
+frontend/public/icons8-ニュース-bubbles-favicons.zip
+
+mcp-demo/node_modules

@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "candynewsbrief-demo": {
+      "type": "stdio",
+      "command": "node",
+      "cwd": "${workspaceFolder}/mcp-demo",
+      "args": [
+        "index.js"
+      ]
+    }
+  }
+}
